@@ -181,6 +181,7 @@
           -->
         <SwitchPreferenceCompat
             android:key="auto_rotate"
+            android:order="-105"
             android:title="@string/accelerometer_title"
             settings:keywords="@string/keywords_auto_rotate"
             settings:controller="com.android.settings.display.AutoRotatePreferenceController"/>
@@ -191,6 +192,7 @@
           -->
         <Preference
             android:key="device_state_auto_rotate"
+            android:order="-104"
             android:title="@string/accelerometer_title"
             android:fragment="com.android.settings.display.DeviceStateAutoRotateDetailsFragment"
             settings:keywords="@string/keywords_auto_rotate"
@@ -198,12 +200,14 @@
 
         <lineageos.preference.LineagePartsPreference
             android:key="rotation"
+            android:order="-103"
             settings:replacesKey="auto_rotate"
             settings:requiresConfig="@*lineageos.platform:bool/config_enableAdvancedRotationSettings"
             settings:requiresFeature="android.hardware.sensor.accelerometer" />
 
         <Preference
             android:key="screen_resolution"
+            android:order="-102"
             android:title="@string/screen_resolution_title"
             android:fragment="com.android.settings.display.ScreenResolutionFragment"
             settings:keywords="@string/keywords_screen_resolution"
@@ -211,6 +215,7 @@
 
         <SwitchPreferenceCompat
             android:key="display_white_balance"
+            android:order="-101"
             android:title="@string/display_white_balance_title"
             android:summary="@string/display_white_balance_summary"
             settings:controller="com.android.settings.display.DisplayWhiteBalancePreferenceController"/>

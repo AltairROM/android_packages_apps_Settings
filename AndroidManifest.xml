@@ -6420,9 +6420,10 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </receiver>
+        <!-- Bound by SystemUI (DozeServiceBinder) while a doze sensor gesture is enabled -->
         <service android:name="com.altair.settings.fragments.ui.doze.DozeService"
                 android:exported="true"
-                android:permission="AltairDozeService">
+                android:permission="android.permission.STATUS_BAR_SERVICE">
         </service>
 
     </application>

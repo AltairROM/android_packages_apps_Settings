@@ -78,12 +78,8 @@ public class PrivateDnsModeDialogPreference extends CustomDialogPreferenceCompat
     private static final int PRIVATE_DNS_MODE_OPEN_DNS = 6;
     private static final int PRIVATE_DNS_MODE_CLEANBROWSING = 7;
     private static final int PRIVATE_DNS_MODE_QUAD9 = 8;
-    private static final int PRIVATE_DNS_MODE_CLOUDFLARE_BLOCK_MALWARE = 5;
-    private static final int PRIVATE_DNS_MODE_CLOUDFLARE_BLOCK_MALWARE_AND_ADULT_CONTENT = 6;
-    private static final int PRIVATE_DNS_MODE_ADGUARD = 7;
-    private static final int PRIVATE_DNS_MODE_OPEN_DNS = 8;
-    private static final int PRIVATE_DNS_MODE_CLEANBROWSING = 9;
-    private static final int PRIVATE_DNS_MODE_QUAD9 = 10;
+    private static final int PRIVATE_DNS_MODE_CLOUDFLARE_BLOCK_MALWARE = 9;
+    private static final int PRIVATE_DNS_MODE_CLOUDFLARE_BLOCK_MALWARE_AND_ADULT_CONTENT = 10;
     private static final int PRIVATE_DNS_MODE_QUAD9_UNSECURED = 11;
     private static final int PRIVATE_DNS_MODE_QUAD9_ECS = 12;
     private static final int PRIVATE_DNS_MODE_QUAD9_UNSECURED_ECS = 13;
